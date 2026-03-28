@@ -18,7 +18,7 @@ router.delete('/deleteTask/:id',protect,authorize,deleteById);
 
 // --- ANALYTICS (Manager Only) ---
 router.get('/getAllTask',protect,authorize,getAllTask);
-router.get('/stats',protect,authorize,getTaskStats);
+router.get('/getTaskStats',protect,authorize,getTaskStats);
 router.get('/overdue',protect,authorize,getOverdueTasks);
-router.get('/performance',protect,authorize,empPerformance)
+router.get('/empPerformance',protect,authorize,empPerformance)
 module.exports = router

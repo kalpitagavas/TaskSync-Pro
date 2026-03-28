@@ -36,5 +36,15 @@ const Login=async(req,res)=>{
         res.status(500).json({success:false,error:err.message})
     }
 }
+// backend/controllers/userController.js
+const getAllEmployees = async (req, res) => {
+    try {
+        // Find all users where role is employee
+        const employees = await User.find({ role: 'employee' }).select('name _id');
+        res.status(200).json({ success: true, data: employees });
+    } catch (err) {
+        res.status(400).json({ success: false, error: err.message });
+    }
+};
 
-module.exports={Register,Login}
+module.exports={Register,Login,getAllEmployees}

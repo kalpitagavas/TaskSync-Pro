@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  /* Premium "Deep Indigo" Theme */
+  --color-brand: #6366f1;           /* Vibrant Indigo - feels modern */
+  --color-brand-dark: #4f46e5;      /* Rich Royal Blue for hover states */
+  --color-accent: #f43f5e;          /* Soft Rose - used for secondary buttons/highlights */
+  
+  /* Background & UI */
+  --color-page-bg: #f9fafb;         /* Very light grey - cleaner than pure white */
+  --color-card-border: #e5e7eb;     /* Subtle border for a "soft" look */
+  
+  /* Status Colors (Muted for better accessibility) */
+  --color-status-pending: #fbbf24;  /* Amber */
+  --color-status-complete: #10b981; /* Emerald */
+  --color-status-error: #ef4444;    /* Soft Red */
+}
